@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived, no longer maintained.** CodeMesh began as a hackathon proof of concept and was retired on November 30, 2026.
+> It depends on `vm2` 3.9.19, which has known, unfixed sandbox escapes (CVE-2023-37466; vm2 itself is discontinued).
+> Please don't use it, and never run code from anyone you don't fully trust with it.
+
 <div align="center">
   <img src="./assets/codemesh-logo.svg" alt="CodeMesh Logo" width="200" />
   <h1>CodeMesh</h1>
